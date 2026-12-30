@@ -7,18 +7,27 @@
     "vscode": "^1.100.0"
   },
   "main": "./client/dist/extension.js",
-  "activationEvents": ["onLanguage:age3xs"],
+  "activationEvents": [
+    "onLanguage:age3xs"
+  ],
   "contributes": {
     "languages": [
       {
         "id": "age3xs",
-        "aliases": ["XS (AoE3 Legacy)"],
-        "extensions": [".xs"]
+        "aliases": [
+          "XS (AoE3 Legacy)"
+        ],
+        "extensions": [
+          ".xs"
+        ]
       }
     ]
   },
   "private": true,
-  "workspaces": ["client", "server"],
+  "workspaces": [
+    "client",
+    "server"
+  ],
   "description": "AoE3 (Legacy) XS language extension for Visual Studio Code.",
   "repository": {
     "type": "git",
@@ -47,6 +56,7 @@
   },
   "scripts": {
     "build": "node esbuild.mjs",
-    "typecheck": "tsc -p client && tsc -p server"
+    "typecheck": "tsc -p client && tsc -p server",
+    "lint": "eslint ."
   }
 }
