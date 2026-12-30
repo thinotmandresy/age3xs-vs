@@ -21,6 +21,13 @@
           ".xs"
         ]
       }
+    ],
+    "grammars": [
+      {
+        "language": "age3xs",
+        "scopeName": "source.age3xs",
+        "path": "./syntaxes/age3xs.tmLanguage.json"
+      }
     ]
   },
   "private": true,

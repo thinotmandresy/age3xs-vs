@@ -1,0 +1,74 @@
+{
+  "name": "XS (AoE3 Legacy)",
+  "scopeName": "source.age3xs",
+  "patterns": [
+    { "include": "#comments" },
+    { "include": "#strings" },
+    { "include": "#numbers" },
+    { "include": "#declarations" },
+    { "include": "#keywords" }
+  ],
+  "repository": {
+    "comments": {
+      "patterns": [
+        { "name": "comment.line.double-slash.age3xs", "match": "//.*$" },
+        { "name": "comment.block.age3xs", "begin": "/\\*", "end": "\\*/" }
+      ]
+    },
+    "strings": {
+      "name": "string.quoted.double.age3xs",
+      "begin": "\"",
+      "end": "\"|$",
+      "patterns": [
+        { "name": "constant.character.escape.age3xs", "match": "\\\\." }
+      ]
+    },
+    "numbers": {
+      "name": "constant.numeric.age3xs",
+      "match": "(?<![\\w.])(\\d+(\\.\\d*)?|\\.\\d+)(?!\\w)"
+    },
+    "declarations": {
+      "patterns": [
+        {
+          "match": "\\b(rule)\\s+([A-Za-z_]\\w*)",
+          "captures": {
+            "1": { "name": "keyword.other.age3xs" },
+            "2": { "name": "entity.name.function.age3xs" }
+          }
+        },
+        {
+          "match": "\\b(label|goto)\\s+([A-Za-z_]\\w*)",
+          "captures": {
+            "1": { "name": "keyword.control.age3xs" },
+            "2": { "name": "entity.name.label.age3xs" }
+          }
+        }
+      ]
+    },
+    "keywords": {
+      "patterns": [
+        {
+          "name": "keyword.control.import.age3xs",
+          "match": "\\binclude\\b"
+        },
+        {
+          "name": "keyword.control.age3xs",
+          "match": "\\b(if|else|for|while|switch|case|default|break|continue|return|breakpoint)\\b"
+        },
+        {
+          "name": "storage.type.age3xs",
+          "match": "\\b(int|float|bool|string|vector|void)\\b"
+        },
+        {
+          "name": "storage.modifier.age3xs",
+          "match": "\\b(extern|const|static|mutable)\\b"
+        },
+        {
+          "name": "keyword.other.rule.age3xs",
+          "match": "\\b(?i:active|inactive|runImmediately|highFrequency|minInterval|maxInterval|priority|group)\\b"
+        },
+        { "name": "constant.language.age3xs", "match": "\\b(true|false)\\b" }
+      ]
+    }
+  }
+}
