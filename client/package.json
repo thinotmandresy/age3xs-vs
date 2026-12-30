@@ -1,0 +1,19 @@
+{
+  "name": "age3xs-vs-client",
+  "version": "0.0.1",
+  "private": true,
+  "description": "AoE3 (Legacy) XS language client for Visual Studio Code.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thinotmandresy/age3xs-vs.git"
+  },
+  "author": "Thinot Mandresy",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/thinotmandresy/age3xs-vs/issues"
+  },
+  "homepage": "https://github.com/thinotmandresy/age3xs-vs#readme",
+  "dependencies": {
+    "vscode-languageclient": "^12.0.0"
+  }
+}

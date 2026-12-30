@@ -1,0 +1,52 @@
+{
+  "name": "age3xs-vs",
+  "version": "0.0.1",
+  "displayName": "XS for Age of Empires III (Legacy)",
+  "publisher": "thinotmandresy",
+  "engines": {
+    "vscode": "^1.100.0"
+  },
+  "main": "./client/dist/extension.js",
+  "activationEvents": ["onLanguage:age3xs"],
+  "contributes": {
+    "languages": [
+      {
+        "id": "age3xs",
+        "aliases": ["XS (AoE3 Legacy)"],
+        "extensions": [".xs"]
+      }
+    ]
+  },
+  "private": true,
+  "workspaces": ["client", "server"],
+  "description": "AoE3 (Legacy) XS language extension for Visual Studio Code.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thinotmandresy/age3xs-vs.git"
+  },
+  "author": "Thinot Mandresy",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/thinotmandresy/age3xs-vs/issues"
+  },
+  "homepage": "https://github.com/thinotmandresy/age3xs-vs#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^22.20.8",
+    "@types/vscode": "^1.100.0",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "prettier": "^3.10.3",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.79.0",
+    "vitest": "^5.1.2"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  },
+  "scripts": {
+    "build": "node esbuild.mjs",
+    "typecheck": "tsc -p client && tsc -p server"
+  }
+}
