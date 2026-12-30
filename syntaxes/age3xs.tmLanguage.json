@@ -19,9 +19,7 @@
       "name": "string.quoted.double.age3xs",
       "begin": "\"",
       "end": "\"|$",
-      "patterns": [
-        { "name": "constant.character.escape.age3xs", "match": "\\\\." }
-      ]
+      "patterns": [{ "name": "constant.character.escape.age3xs", "match": "\\\\." }]
     },
     "numbers": {
       "name": "constant.numeric.age3xs",
@@ -63,10 +61,12 @@
           "name": "storage.modifier.age3xs",
           "match": "\\b(extern|const|static|mutable)\\b"
         },
+        { "name": "storage.type.class.age3xs", "match": "\\bclass\\b" },
         {
           "name": "keyword.other.rule.age3xs",
           "match": "\\b(?i:active|inactive|runImmediately|highFrequency|minInterval|maxInterval|priority|group)\\b"
         },
+        { "name": "keyword.other.limit.age3xs", "match": "\\b(infiniteLoopLimit|infiniteRecursionLimit)\\b" },
         { "name": "constant.language.age3xs", "match": "\\b(true|false)\\b" }
       ]
     }
