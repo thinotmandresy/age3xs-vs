@@ -2,9 +2,10 @@ import js from "@eslint/js";
 import prettier from "eslint-config-prettier";
 import { defineConfig, globalIgnores } from "eslint/config";
 import tseslint from "typescript-eslint";
+import globals from "globals";
 
 export default defineConfig(
-  globalIgnores(["**/dist/**"]),
+  globalIgnores(["**/dist/**", "**/.vscode-test/**"]),
   js.configs.recommended,
   {
     files: ["**/*.ts"],
@@ -14,6 +15,12 @@ export default defineConfig(
         projectService: true,
         tsconfigRootDir: import.meta.dirname,
       },
+    },
+  },
+  {
+    files: ["**/*.cjs"],
+    languageOptions: {
+      globals: globals.node,
     },
   },
   prettier,
