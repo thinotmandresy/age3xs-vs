@@ -2,18 +2,14 @@ import {
   createConnection,
   ProposedFeatures,
   TextDocuments,
-  TextDocumentSyncKind,
 } from "vscode-languageserver/node";
 import { TextDocument } from "vscode-languageserver-textdocument";
+import { capabilities } from "./capabilities";
 
 const connection = createConnection(ProposedFeatures.all);
 const documents = new TextDocuments(TextDocument);
 
-connection.onInitialize(() => ({
-  capabilities: {
-    textDocumentSync: TextDocumentSyncKind.Incremental,
-  },
-}));
+connection.onInitialize(() => ({ capabilities }));
 
 connection.onInitialized(() => {
   connection.console.log("XS language server started.");

@@ -59,6 +59,7 @@
     "typecheck": "tsc -p client && tsc -p server",
     "lint": "eslint .",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "test": "vitest run"
   }
 }
