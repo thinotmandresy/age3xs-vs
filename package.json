@@ -57,6 +57,8 @@
   "scripts": {
     "build": "node esbuild.mjs",
     "typecheck": "tsc -p client && tsc -p server",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   }
 }

@@ -1,11 +1,17 @@
 import * as path from "node:path";
 import type { ExtensionContext } from "vscode";
-import { LanguageClient, TransportKind, type ServerOptions } from "vscode-languageclient/node";
+import {
+  LanguageClient,
+  TransportKind,
+  type ServerOptions,
+} from "vscode-languageclient/node";
 
 let client: LanguageClient | undefined;
 
 export async function activate(context: ExtensionContext) {
-  const serverModule = context.asAbsolutePath(path.join("server", "dist", "server.js"));
+  const serverModule = context.asAbsolutePath(
+    path.join("server", "dist", "server.js"),
+  );
 
   const serverOptions: ServerOptions = {
     module: serverModule,
