@@ -19,7 +19,8 @@
         ],
         "extensions": [
           ".xs"
-        ]
+        ],
+        "configuration": "./language-configuration.json"
       }
     ],
     "grammars": [

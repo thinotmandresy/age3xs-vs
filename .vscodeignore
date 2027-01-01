@@ -5,3 +5,4 @@
 !client/dist/extension.js
 !server/dist/server.js
 !syntaxes/age3xs.tmLanguage.json
+!language-configuration.json
